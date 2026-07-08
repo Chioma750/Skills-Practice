@@ -17,8 +17,8 @@ func CountAlpha(text string) int {
 	}
 	return Counter
 }
-func main() {
-	fmt.Println(CountAlpha("Hello world"))
-	fmt.Println(CountAlpha("H e l l o"))
-	fmt.Println(CountAlpha("H1e2l3l4o"))
-}
+// func main() {
+// 	fmt.Println(CountAlpha("Hello world"))
+// 	fmt.Println(CountAlpha("H e l l o"))
+// 	fmt.Println(CountAlpha("H1e2l3l4o"))
+// }

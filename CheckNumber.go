@@ -4,12 +4,12 @@
 package main
 
 import (
-	// "fmt"
+	"fmt"
 	"unicode"
 )
 
 func CheckNumber(words string) bool {
-	for _, char := range words {
+	for _, char := range words { 
 		if unicode.IsDigit(rune(char)) {
 			return true
 		}
@@ -19,4 +19,4 @@ func CheckNumber(words string) bool {
 // func main() {
 // 	fmt.Println(CheckNumber("Hello"))
 // 	fmt.Println(CheckNumber("Hello1"))
-// }
+// } 
